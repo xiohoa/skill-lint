@@ -1,0 +1,26 @@
+{
+  "name": "skill-lint",
+  "version": "0.1.0",
+  "description": "Lint Agent Skill (SKILL.md) files: frontmatter, naming, description triggers and broken links. Zero dependencies.",
+  "license": "MIT",
+  "author": "xiohoa",
+  "bin": {
+    "skill-lint": "bin/skill-lint.js"
+  },
+  "main": "src/lint.js",
+  "scripts": {
+    "test": "node --test",
+    "lint:examples": "node bin/skill-lint.js examples/good-skill"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "agent-skills",
+    "skill-md",
+    "linter",
+    "claude-code",
+    "ai-agents",
+    "cli"
+  ]
+}
